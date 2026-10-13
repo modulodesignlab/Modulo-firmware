@@ -1157,6 +1157,10 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo LED Tower
+### [0.1.38] - 2026-10-13
+- Tasto touch: un tocco breve accende o spegne la luce, tenendolo premuto si regola la luminosità (dimmer). Il verso si alterna a ogni pressione lunga: parte in salita se la luce è spenta o al minimo, in discesa se è al massimo. Al rilascio la luminosità resta quella raggiunta e viene ripristinata alla riaccensione.
+- Se il sensore risulta toccato all'avvio (guasto) il tasto viene ignorato finché non torna a riposo.
+
 ### [0.1.37] - 2026-10-02
 - Il modulo si avvia sempre in discovery su uno slot I2C temporaneo casuale: la Base lo riconosce dal Chip ID e gli riassegna lo stesso ID. Un ID vecchio salvato non può più finire in conflitto con quello di un altro modulo.
 - Se due moduli scelgono lo stesso slot, cambiano slot su richiesta della Base o da soli dopo 10 s senza assegnazione.

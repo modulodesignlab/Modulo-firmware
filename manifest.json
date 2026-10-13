@@ -37,10 +37,10 @@
       "sha256": "ba231073369c302753facef9a491a1705ba44a446c046df1e1650f6a2473a239"
     },
     "led_tower": {
-      "version": "0.1.37",
+      "version": "0.1.38",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/light-v0.1.37/led_tower.bin",
-      "sha256": "140216951a7351a77399296e34f7e88522176005cb35b87eba94373b8fd10763"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/light-v0.1.38/led_tower.bin",
+      "sha256": "22d481a9e5c9db5b59415f9529fbb153942262ae34de6848c8aba4dc8788d7b4"
     }
   }
 }
