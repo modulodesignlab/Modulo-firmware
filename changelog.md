@@ -5,6 +5,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.139] - 2026-12-03
+- Base rev. 2: gli slot vuoti restano spenti e un elemento inserito viene riconosciuto in circa un secondo e mezzo.
+- All'avvio si accendono solo gli slot con un elemento.
 ### [0.1.137] - 2026-12-03
 - Base rev. 2: gli elementi vengono di nuovo riconosciuti (dalla 0.1.134 la scansione li scartava).
 ### [0.1.136] - 2026-12-03
