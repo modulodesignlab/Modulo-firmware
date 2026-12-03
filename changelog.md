@@ -5,6 +5,8 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.142] - 2026-12-03
+- Gli slot non vengono più spenti mentre un elemento si aggiorna. Correzione della 0.1.141.
 ### [0.1.141] - 2026-12-03
 - Base rev. 2: slot vuoti senza tensione (impulso di prova a bassa tensione per rilevare gli elementi), slot spenti in 2-3 s quando l'elemento sparisce, ed elementi su più slot. La Base chiede a ogni elemento quante extension board usa, riconosce i loro slot con l'handshake EXT_ID, li accende e poi abilita il carico dell'elemento; ogni 30 s ricontrolla le estensioni e spegne il carico se una si perde. Numero di slot impostabile dall'app.
 
