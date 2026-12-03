@@ -5,6 +5,8 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.134] - 2026-12-03
+- Base rev. 2: gli slot vuoti non vengono più scambiati per un bus I2C bloccato, quindi niente reset inutili né slot spenti senza motivo.
 ### [0.1.133] - 2026-12-03
 - Come la 0.1.132 (Base rev. 2). L'app già installata torna a vedere se l'alimentatore regge il Wireless Charger.
 ### [0.1.132] - 2026-12-03
