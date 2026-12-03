@@ -5,6 +5,12 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.132] - 2026-12-03
+- Solo per la Base rev. 2. Ogni slot ha il suo canale I2C (multiplexer TCA9548A): la Base sa in che slot si trova ogni modulo.
+- Gli slot si accendono uno alla volta e la Base controlla la tensione di ciascuno: uno slot in corto o in errore viene spento, segnalato all'app e riprovato più tardi.
+- Corrente misurata per ogni slot, con avviso oltre 1,3 A.
+- USB-PD a 20 V con CH224A; la Base misura da sola la tensione del bus.
+- Se un modulo blocca il bus I2C, la Base lo sblocca resettando il multiplexer e, se serve, spegne quello slot.
 ### [0.1.130] - 2026-10-08
 - Notifiche: se il telefono indica un modulo che non è (più) uno Smart Screen, ad esempio perché dopo un riavvio della Base gli ID dei moduli sono cambiati, la Base invia il popup allo Smart Screen collegato.
 
