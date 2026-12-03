@@ -5,6 +5,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.141] - 2026-12-03
+- Base rev. 2: slot vuoti senza tensione (impulso di prova a bassa tensione per rilevare gli elementi), slot spenti in 2-3 s quando l'elemento sparisce, ed elementi su più slot. La Base chiede a ogni elemento quante extension board usa, riconosce i loro slot con l'handshake EXT_ID, li accende e poi abilita il carico dell'elemento; ogni 30 s ricontrolla le estensioni e spegne il carico se una si perde. Numero di slot impostabile dall'app.
+
 ### [0.1.139] - 2026-12-03
 - Base rev. 2: gli slot vuoti restano spenti e un elemento inserito viene riconosciuto in circa un secondo e mezzo.
 - All'avvio si accendono solo gli slot con un elemento.
@@ -477,6 +480,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Bluetooth Speaker
+### [0.1.45] - 2026-12-03
+- Supporto agli elementi su più slot (scheda logica + extension board): nuovi comandi EXT_GET_FOOTPRINT / EXT_SET_ID / EXT_LOAD / EXT_SET_FOOTPRINT per l'handshake EXT_ID con la Base. Il numero di estensioni parte da 0, quindi l'elemento funziona come prima finché non lo cambi dall'app.
+
 ### [0.1.44] - 2026-10-07
 - Protezione per i tasti touch guasti: un tasto che all'avvio risulta già toccato, o che resta premuto per più di 8 s, viene escluso e non cambia più brano né volume. Torna attivo dopo 30 s consecutivi a riposo (es. schedina TTP223 sostituita).
 - Volume dai tasti solo dopo 1 s di pressione (prima 0,5 s), per al massimo 5 s; filtro antirimbalzo più lungo.
@@ -591,6 +597,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Environmental Monitor
+### [0.1.112] - 2026-12-03
+- Risponde ai nuovi comandi degli elementi su più slot come elemento da 1 slot (IO19 resta usato da questo elemento).
+
 ### [0.1.111] - 2026-10-02
 - Calibrazione di temperatura e umidità dall'app: le correzioni sono salvate nel modulo e restano dopo un riavvio o un aggiornamento.
 - Correzione di fabbrica della temperatura portata da −1,8 °C a −0,6 °C: con l'ENS160 spento il modulo non scalda più il sensore.
@@ -856,6 +865,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Smart Screen 128
+### [0.1.56] - 2026-12-03
+- Supporto agli elementi su più slot (scheda logica + extension board): nuovi comandi EXT_GET_FOOTPRINT / EXT_SET_ID / EXT_LOAD / EXT_SET_FOOTPRINT per l'handshake EXT_ID con la Base. Il numero di estensioni parte da 0, quindi l'elemento funziona come prima finché non lo cambi dall'app.
+
 ### [0.1.55] - 2026-10-02
 - Il modulo si avvia sempre in discovery su uno slot I2C temporaneo casuale: la Base lo riconosce dal Chip ID e gli riassegna lo stesso ID. Un ID vecchio salvato non può più finire in conflitto con quello di un altro modulo.
 - Se due moduli scelgono lo stesso slot, cambiano slot su richiesta della Base o da soli dopo 10 s senza assegnazione.
@@ -1115,6 +1127,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo USB-C Charger
+### [0.1.9] - 2026-12-03
+- Supporto agli elementi su più slot (scheda logica + extension board): nuovi comandi EXT_GET_FOOTPRINT / EXT_SET_ID / EXT_LOAD / EXT_SET_FOOTPRINT per l'handshake EXT_ID con la Base. Il numero di estensioni parte da 0, quindi l'elemento funziona come prima finché non lo cambi dall'app.
+
 ### [0.1.8] - 2026-10-02
 - Il modulo si avvia sempre in discovery su uno slot I2C temporaneo casuale: la Base lo riconosce dal Chip ID e gli riassegna lo stesso ID. Un ID vecchio salvato non può più finire in conflitto con quello di un altro modulo.
 - Se due moduli scelgono lo stesso slot, cambiano slot su richiesta della Base o da soli dopo 10 s senza assegnazione.
@@ -1143,6 +1158,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Wireless Charger
+### [0.1.11] - 2026-12-03
+- Supporto agli elementi su più slot (scheda logica + extension board): nuovi comandi EXT_GET_FOOTPRINT / EXT_SET_ID / EXT_LOAD / EXT_SET_FOOTPRINT per l'handshake EXT_ID con la Base. Il numero di estensioni parte da 0, quindi l'elemento funziona come prima finché non lo cambi dall'app.
+
 ### [0.1.10] - 2026-10-02
 - Il modulo si avvia sempre in discovery su uno slot I2C temporaneo casuale: la Base lo riconosce dal Chip ID e gli riassegna lo stesso ID. Un ID vecchio salvato non può più finire in conflitto con quello di un altro modulo.
 - Se due moduli scelgono lo stesso slot, cambiano slot su richiesta della Base o da soli dopo 10 s senza assegnazione.
@@ -1177,6 +1195,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo LED Tower
+### [0.1.39] - 2026-12-03
+- Risponde ai nuovi comandi degli elementi su più slot come elemento da 1 slot (IO19 resta usato da questo elemento).
+
 ### [0.1.38] - 2026-10-13
 - Tasto touch: un tocco breve accende o spegne la luce, tenendolo premuto si regola la luminosità (dimmer). Il verso si alterna a ogni pressione lunga: parte in salita se la luce è spenta o al minimo, in discesa se è al massimo. Al rilascio la luminosità resta quella raggiunta e viene ripristinata alla riaccensione.
 - Se il sensore risulta toccato all'avvio (guasto) il tasto viene ignorato finché non torna a riposo.

@@ -2,45 +2,45 @@
   "schema_version": 1,
   "firmwares": {
     "base": {
-      "version": "0.1.139",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/base-v0.1.139/Modulo.bin",
-      "sha256": "bbf1dba281293e09956fa5b320706ea3fbc724fe6032c3e3c3e2e0d7aaac5d62"
+      "version": "0.1.141",
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/base-v0.1.141/Modulo.bin",
+      "sha256": "4f3e9639863c6e8f02f5e5ea421d2a05c5337114048c9674bc5b3848ea4f0543"
     },
     "bluetooth_speaker": {
-      "version": "0.1.44",
+      "version": "0.1.45",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/speaker-v0.1.44/bluetooth_speaker.bin",
-      "sha256": "a9a492efbddcf40c750a4bf69fb7ac4f8b6d9b024ecbac771db7763d6bb5fa67"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/speaker-v0.1.45/bluetooth_speaker.bin",
+      "sha256": "557cbae588a46245cc575971032eb3703bbc58e5d817766241fde96a6c32120b"
     },
     "environmental_monitor": {
-      "version": "0.1.111",
+      "version": "0.1.112",
       "minimum_base_version": "0.1.126",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/env-v0.1.111/environmental_monitor.bin",
-      "sha256": "2d14b9a70e8327237f10aa62323abdf5e3ad6e16c80d57a50af40be763cde49b"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/env-v0.1.112/environmental_monitor.bin",
+      "sha256": "8e16b048f8076d1a1355b9605e2fe2171550010b698f07e9ece88d69305925f4"
     },
     "smart_screen_128": {
-      "version": "0.1.55",
+      "version": "0.1.56",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/screen-v0.1.55/smart_screen_128.bin",
-      "sha256": "3b06279ca904f115e30282314df8ca735e0325d335dc9b8eb0a5b746203fa952"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/screen-v0.1.56/smart_screen_128.bin",
+      "sha256": "5ab6b2d3598207d5c70760fd9d45c7ac9f3bf8d34b973ea434bfd8fe345fb1a4"
     },
     "usb_c_charger": {
-      "version": "0.1.8",
+      "version": "0.1.9",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/charger-v0.1.8/usb_c_charger.bin",
-      "sha256": "b5de17a47248f5f06fadda56876865af3c4573b7d1c3c564f588da31021a3f26"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/charger-v0.1.9/usb_c_charger.bin",
+      "sha256": "9515b50028f019f206d08bb8119155c6a8e51f8ecdb21d2ae10598d6ddff2a43"
     },
     "wireless_charger": {
-      "version": "0.1.10",
+      "version": "0.1.11",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/wcharge-v0.1.10/wireless_charger.bin",
-      "sha256": "ba231073369c302753facef9a491a1705ba44a446c046df1e1650f6a2473a239"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/wcharge-v0.1.11/wireless_charger.bin",
+      "sha256": "ff58593e892621694f0547c4dd06dabacef9a2ad46b4b9324abd6de90aa2dd12"
     },
     "led_tower": {
-      "version": "0.1.38",
+      "version": "0.1.39",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/light-v0.1.38/led_tower.bin",
-      "sha256": "22d481a9e5c9db5b59415f9529fbb153942262ae34de6848c8aba4dc8788d7b4"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/light-v0.1.39/led_tower.bin",
+      "sha256": "b7cc22fd3fa90bc1d59f502cff62fe0d914a903a0df3d6c1dc1b74505d2ece1d"
     }
   }
 }
