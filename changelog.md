@@ -5,6 +5,8 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.133] - 2026-12-03
+- Come la 0.1.132 (Base rev. 2). L'app già installata torna a vedere se l'alimentatore regge il Wireless Charger.
 ### [0.1.132] - 2026-12-03
 - Solo per la Base rev. 2. Ogni slot ha il suo canale I2C (multiplexer TCA9548A): la Base sa in che slot si trova ogni modulo.
 - Gli slot si accendono uno alla volta e la Base controlla la tensione di ciascuno: uno slot in corto o in errore viene spento, segnalato all'app e riprovato più tardi.
