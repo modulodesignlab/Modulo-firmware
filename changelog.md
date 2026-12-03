@@ -5,6 +5,8 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.137] - 2026-12-03
+- Base rev. 2: gli elementi vengono di nuovo riconosciuti (dalla 0.1.134 la scansione li scartava).
 ### [0.1.136] - 2026-12-03
 - Base rev. 2: gli slot senza elementi restano spenti (0 V). Quando inserisci un elemento la Base lo rileva e accende il suo slot.
 ### [0.1.135] - 2026-12-03
