@@ -5,6 +5,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.135] - 2026-12-03
+- Base rev. 2: gli elementi vengono riconosciuti in circa un secondo da quando li inserisci.
+- Un elemento reinserito che resta bloccato viene sbloccato o riavviato automaticamente, invece di non comparire più.
 ### [0.1.134] - 2026-12-03
 - Base rev. 2: gli slot vuoti non vengono più scambiati per un bus I2C bloccato, quindi niente reset inutili né slot spenti senza motivo.
 ### [0.1.133] - 2026-12-03
