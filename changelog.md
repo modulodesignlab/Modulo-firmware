@@ -5,6 +5,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.143] - 2026-12-07
+- Elementi su più slot riconosciuti in automatico: la Base prova gli slot adiacenti e i blocchi 2x2 attorno all'elemento, trova le extension board con l'handshake EXT_ID, accende i loro slot e poi abilita il carico. Nessuna impostazione dall'app.
+
 ### [0.1.142] - 2026-12-03
 - Gli slot non vengono più spenti mentre un elemento si aggiorna. Correzione della 0.1.141.
 ### [0.1.141] - 2026-12-03
@@ -482,6 +485,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Bluetooth Speaker
+### [0.1.46] - 2026-12-07
+- L'elemento dichiara da solo di essere su più slot: non serve più scegliere il numero di slot dall'app. La Base cerca le extension board negli slot vicini e accende quelli giusti.
+
 ### [0.1.45] - 2026-12-03
 - Supporto agli elementi su più slot (scheda logica + extension board): nuovi comandi EXT_GET_FOOTPRINT / EXT_SET_ID / EXT_LOAD / EXT_SET_FOOTPRINT per l'handshake EXT_ID con la Base. Il numero di estensioni parte da 0, quindi l'elemento funziona come prima finché non lo cambi dall'app.
 
@@ -1160,6 +1166,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Wireless Charger
+### [0.1.12] - 2026-12-07
+- L'elemento dichiara da solo di essere su più slot: non serve più scegliere il numero di slot dall'app. La Base cerca le extension board negli slot vicini e accende quelli giusti.
+
 ### [0.1.11] - 2026-12-03
 - Supporto agli elementi su più slot (scheda logica + extension board): nuovi comandi EXT_GET_FOOTPRINT / EXT_SET_ID / EXT_LOAD / EXT_SET_FOOTPRINT per l'handshake EXT_ID con la Base. Il numero di estensioni parte da 0, quindi l'elemento funziona come prima finché non lo cambi dall'app.
 

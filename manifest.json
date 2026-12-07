@@ -2,15 +2,15 @@
   "schema_version": 1,
   "firmwares": {
     "base": {
-      "version": "0.1.142",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/base-v0.1.142/Modulo.bin",
-      "sha256": "5da9fa425391d4c853eb616438f1ca9501c222124dfc0d45fae44df6367c2ecd"
+      "version": "0.1.143",
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/base-v0.1.143/Modulo.bin",
+      "sha256": "098644aea694d576b1e52a45d03965dfd29737d2ae529b5bbb588e6e0dc03805"
     },
     "bluetooth_speaker": {
-      "version": "0.1.45",
+      "version": "0.1.46",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/speaker-v0.1.45/bluetooth_speaker.bin",
-      "sha256": "557cbae588a46245cc575971032eb3703bbc58e5d817766241fde96a6c32120b"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/speaker-v0.1.46/bluetooth_speaker.bin",
+      "sha256": "16c0d61255791e5869b0ae8d3af1f5c6916b7b87ddc7b2c7145df8b32bfb2b8b"
     },
     "environmental_monitor": {
       "version": "0.1.112",
@@ -31,10 +31,10 @@
       "sha256": "9515b50028f019f206d08bb8119155c6a8e51f8ecdb21d2ae10598d6ddff2a43"
     },
     "wireless_charger": {
-      "version": "0.1.11",
+      "version": "0.1.12",
       "minimum_base_version": "0.1.125",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/wcharge-v0.1.11/wireless_charger.bin",
-      "sha256": "ff58593e892621694f0547c4dd06dabacef9a2ad46b4b9324abd6de90aa2dd12"
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/wcharge-v0.1.12/wireless_charger.bin",
+      "sha256": "f6f49ee0befbb529bfb00637ab751f44f10826e7d7a99a8b5e68652dd347e4ae"
     },
     "led_tower": {
       "version": "0.1.39",
