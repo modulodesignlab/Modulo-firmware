@@ -5,6 +5,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.147] - 2026-12-07
+- Elementi su più slot: le extension board vengono riconosciute anche quando SDA resta bassa indipendentemente da EXT_ID (prototipi attuali), usando la firma fissa SDA bassa / SCL alta sugli slot vicini con un carico rilevato. Se un invio all'app fallisce a metà, la Base chiude la connessione invece di mandare frammenti non validi.
+
 ### [0.1.143] - 2026-12-07
 - Elementi su più slot riconosciuti in automatico: la Base prova gli slot adiacenti e i blocchi 2x2 attorno all'elemento, trova le extension board con l'handshake EXT_ID, accende i loro slot e poi abilita il carico. Nessuna impostazione dall'app.
 

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "firmwares": {
     "base": {
-      "version": "0.1.143",
-      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/base-v0.1.143/Modulo.bin",
-      "sha256": "098644aea694d576b1e52a45d03965dfd29737d2ae529b5bbb588e6e0dc03805"
+      "version": "0.1.147",
+      "url": "https://github.com/modulodesignlab/Modulo-firmware/releases/download/base-v0.1.147/Modulo.bin",
+      "sha256": "1412c3da389354aea21fe48f4f57f430b80375d097a4d0d4da53fc5a35912d11"
     },
     "bluetooth_speaker": {
       "version": "0.1.46",
