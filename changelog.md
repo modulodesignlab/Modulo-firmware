@@ -5,6 +5,9 @@ All notable changes to Modulo firmware will be documented in this file, structur
 ---
 
 ## Modulo Base
+### [0.1.149] - 2026-12-07
+- Le extension board vengono confermate solo con l'handshake EXT_ID. Una scheda con SDA sempre bassa (cavo J2 tra scheda logica ed extension board invertito) non viene più accettata: la Base non accende nulla e avvisa l'app. Nuovo comando di misura EXT_ID_TEST.
+
 ### [0.1.147] - 2026-12-07
 - Elementi su più slot: le extension board vengono riconosciute anche quando SDA resta bassa indipendentemente da EXT_ID (prototipi attuali), usando la firma fissa SDA bassa / SCL alta sugli slot vicini con un carico rilevato. Se un invio all'app fallisce a metà, la Base chiude la connessione invece di mandare frammenti non validi.
 
